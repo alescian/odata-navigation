@@ -1,0 +1,64 @@
+<mvc:View controllerName="deltalight.com.navigateodata.controller.Third"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+    <Page id="page3" title="{i18n>thirdTitle}" showNavButton="true" navButtonPress="onBack">
+        <content>
+            <f:SimpleForm id="_IDGenSimpleForm" editable="false" title="Product Information" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="4" emptySpanM="4">
+                <f:content>
+                    <core:Title id="_IDGenTitle" text="Basic Information"></core:Title>
+
+                    <Label id="_IDGenLabel12" text="Product ID" required="true"/>
+                    <Input id="_IDGenInpupt3" />
+                    <Label id="_IDGenLabel22" text="Product Name" required="true" />
+                    <Input id="_IDGenInput232" />
+                    <Label id="_IDGenLabel32" text="Product Description"/>
+                    <Input id="_IDGenInput32" />
+
+                    <core:Title id="_IDGenTitle2" text="Detail Information"></core:Title>
+
+                    <Label id="_IDGenLabel42" text="Price"/>
+                    <Input id="_IDGenInput42" />
+                    <Label id="_IDGenLabel52" text="Currency"/>
+                    <Input id="_IDGenInput52" />
+                    <Label id="_IDGenLabel62" text="Status"/>
+                    <Input id="_IDGenInput62" />
+                </f:content>
+            </f:SimpleForm>
+            <Table id="_IDGenTable1" >
+                <headerToolbar>
+                    <Toolbar id="_IDGenToolbar" >
+                        <Label id="_IDGenLabel" text="Supplier Items" design="Bold" class="sapMH3FontSize" ></Label>
+                        <ToolbarSpacer id="_IDGenToolbarSpacer" />
+                        <Button id="_IDGenButton" icon="sap-icon://add" press="onAddRow"></Button>
+                    </Toolbar>
+                </headerToolbar>
+                <columns>
+                    <Column id="_IDGenColumn1" >
+                        <Text id="_IDGenText" text="Supplier ID"/>
+                    </Column>
+                    <Column id="_IDGenColumn2" >
+                        <Text id="_IDGenText1" text="Product ID"/>
+                    </Column>
+                    <Column id="_IDGenColumn3" >
+                        <Text id="_IDGenText2" text="Supplier Name"/>
+                    </Column>
+                    <Column id="_IDGenColumn4" >
+                        <Text id="_IDGenText3" text="Supplier Location"/>
+                    </Column>
+                </columns>
+            </Table>
+
+        </content>
+
+        <footer>
+            <Bar id="_IDGenBar3">
+                <contentRight>
+                    <Button id="_IDGenButton5" text="Save" icon="sap-icon://save" press="onSave" type="Critical"></Button>
+                    <Button id="_IDGenButton6" text="Cancel" icon="sap-icon://cancel" press="onCancel" type="Attention"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

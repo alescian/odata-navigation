@@ -1,0 +1,36 @@
+<mvc:View controllerName="deltalight.com.navigateodata.controller.First"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <List id="_IDGenList" items="{/ProductsSet}" mode="SingleSelectMaster" selectionChange="onSelEmp">
+                <headerToolbar>
+                    <Toolbar id="_IDGenToolbar2">
+                        <Text id="_IDGenText34" text="{i18n>oDataTitle}" class="sapMH3FontSize"></Text>
+                        <ToolbarSpacer id="_IDGenToolbarSpacer3" />
+                        <SearchField id="_IDGenSearchField3" width="30%" liveChange="onSearchOdata"/>
+                        <Button id="_IDGenButton63" icon="sap-icon://sort-ascending" press="sortAsc"/>
+                        <Button id="_IDGenButton73" icon="sap-icon://sort-descending" press="sortDesc"/>
+                    </Toolbar>
+                </headerToolbar>
+                <ObjectListItem id="_IDGenObjectListItem1" title="{Prdname}" number="{Prdprice}" numberUnit="{Currcode}">
+                    <attributes>
+                        <ObjectAttribute id="_IDGenObjectAttribute2" title="Product ID" text="{Prdid}"/>
+                        <ObjectAttribute id="_IDGenObjectAttribute3" title="Description" text="{Prddesc}"/>
+                    </attributes>
+                    <firstStatus>
+                        <ObjectStatus id="_IDGenObjectStatus1" text="{Status}"/>
+                    </firstStatus>
+                </ObjectListItem>
+            </List>
+        </content>
+
+        <footer>
+            <Bar id="_IDGenBar">
+                <contentRight>
+                    <Button id="_IDGenButton3" text="Create Product" icon="sap-icon://add" press="onCreate" type="Emphasized"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

@@ -1,0 +1,160 @@
+{
+  "_version": "1.37.0",
+  "sap.app": {
+    "id": "deltalight.com.navigateodata",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.19.1",
+      "toolsId": "9f31944a-bc63-427e-bd6f-b96772524c33"
+    },
+    "dataSources": {
+      "mainService": {
+        "uri": "/sap/opu/odata/sap/ZTEST_PROD_SUPPLIER_SRV/",
+        "type": "OData",
+        "settings": {
+          "annotations": [],
+          "localUri": "localService/mainService/metadata.xml",
+          "odataVersion": "2.0"
+        }
+      }
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.96.14",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "deltalight.com.navigateodata.i18n.i18n"
+        }
+      },
+      "": {
+        "dataSource": "mainService",
+        "preload": true,
+        "settings": {}
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "async": true,
+        "viewPath": "deltalight.com.navigateodata.view",
+        "controlAggregation": "pages",
+        "controlId": "app"
+      },
+      "routes": [
+        {
+          "name": "RouteFirst",
+          "pattern": "",
+          "target": [
+            "TargetFirst"
+          ]
+        },
+        {
+          "name": "RouteSecond",
+          "pattern": "secondview/{prdid}",
+          "target": [
+            "TargetSecond"
+          ]
+        },
+        {
+          "name": "RouteThird",
+          "pattern": "thirdview",
+          "target": [
+            "TargetThird"
+          ]
+        },
+        {
+          "name": "RouteFourth",
+          "pattern": "fourthview/{prdid}",
+          "target": [
+            "TargetFourth"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetFirst": {
+          "viewType": "XML",
+          "transition": "slide",
+          "clearControlAggregation": false,
+          "viewId": "idFirst",
+          "viewName": "First",
+          "viewLevel": 1
+        },
+        "TargetSecond": {
+          "viewType": "XML",
+          "transition": "slide",
+          "clearControlAggregation": false,
+          "viewId": "idSecond",
+          "viewName": "Second",
+          "viewLevel": 2
+        },
+        "TargetThird": {
+          "viewType": "XML",
+          "transition": "slide",
+          "clearControlAggregation": false,
+          "viewId": "idThird",
+          "viewName": "Third",
+          "viewLevel": 2
+        },
+        "TargetFourth": {
+          "viewType": "XML",
+          "transition": "slide",
+          "clearControlAggregation": false,
+          "viewId": "idFourth",
+          "viewName": "Fourth",
+          "viewLevel": 3
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "deltalight.com.navigateodata.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "App"
+    }
+  }
+}

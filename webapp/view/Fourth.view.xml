@@ -1,0 +1,42 @@
+<mvc:View controllerName="deltalight.com.navigateodata.controller.Fourth"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+    <Page id="page4" title="{i18n>fourthTitle}" showNavButton="true" navButtonPress="onBack">
+        <content>
+
+            <f:SimpleForm id="_IDGenSimpleForm2" editable="false" title="Product Information" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="4" emptySpanM="4">
+                <f:content>
+                    <core:Title id="_IDGenTitle3" text="Basic Information"></core:Title>
+
+                    <Label id="_IDGenLabel122" text="Product ID" />
+                    <Input id="_IDGenInpupt32" enabled="false" value="{Prdid}"/>
+                    <Label id="_IDGenLabel222" text="Product Name" required="true" />
+                    <Input id="_IDGenInput234" value="{Prdname}"/>
+                    <Label id="_IDGenLabel322" text="Product Description" required="true"/>
+                    <Input id="_IDGenInput322" value="{Prddesc}"/>
+
+                    <core:Title id="_IDGenTitle22" text="Detail Information"></core:Title>
+
+                    <Label id="_IDGenLabel422" text="Price" required="true"/>
+                    <Input id="_IDGenInput422" value="{Prdprice}"/>
+                    <Label id="_IDGenLabel522" text="Currency" required="true"/>
+                    <Input id="_IDGenInput522" value="{Currcode}"/>
+                    <Label id="_IDGenLabel622" text="Status" required="true"/>
+                    <Input id="_IDGenInput622" value="{Status}"/>
+                </f:content>
+            </f:SimpleForm>
+
+        </content>
+
+        <footer>
+            <Bar id="_IDGenBar4">
+                <contentRight>
+                    <Button id="_IDGenButton7" text="Save" icon="sap-icon://save" press="onSave" type="Critical"></Button>
+                    <Button id="_IDGenButton8" text="Cancel" icon="sap-icon://cancel" press="onCancel" type="Attention"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+    </Page>
+</mvc:View>

@@ -1,0 +1,55 @@
+<mvc:View controllerName="deltalight.com.navigateodata.controller.Second"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:core="sap.ui.core"
+    xmlns="sap.m">
+    <Page id="page2" title="{i18n>secondTitle}" showNavButton="true" navButtonPress="onBack">
+        <content>
+
+            <ObjectHeader id="_IDGenObjectHeader" title="{Prdname}" number="{Prdprice}" numberUnit="{currcode}">
+                <attributes>
+                    <ObjectAttribute id="_IDGenObjectAttribute4" title="Product ID" text="{Prdid}"/>
+                    <ObjectAttribute id="_IDGenObjectAttribute5" title="Description" text="{Prddesc}"/>
+                </attributes>
+                <statuses>
+                    <ObjectStatus id="_IDGenObjectStatus6" text="{Status}"/>
+                </statuses>
+
+            </ObjectHeader>
+            <IconTabBar id="_IDGenIconTabBar2">
+                <items>
+                    <IconTabFilter id="_IDGenIconTabFilter2" icon="sap-icon://hint">
+                        <f:SimpleForm id="_IDGenSimpleForm4" editable="false" title="Employee Detail" layout="ResponsiveGridLayout" labelSpanL="3" labelSpanM="3" emptySpanL="4" emptySpanM="4">
+                            <f:content>
+
+                                <Label id="_IDGenLabel13" text="Product Id" required="true"/>
+                                <Text id="_IDGenText33" text="{Prdid}" />
+                                <Label id="_IDGenLabel223" text="Product Name" />
+                                <Input id="_IDGenInput233" value="{Prdname}"/>
+                                <Label id="_IDGenLabel33" text="Product Description"/>
+                                <Input id="_IDGenInput33" value="{Prddesc}" />
+                                <Label id="_IDGenLabel43" text="Product Price"/>
+                                <Input id="_IDGenInput43" value="{Prdprice}" />
+                                <Label id="_IDGenLabel60" text="Product Currency Code"/>
+                                <Input id="_IDGenInput53" value="{Currcode}" />
+                                <Label id="_IDGenLabel63" text="Product Status"/>
+                                <Input id="_IDGenInput63" value="{Status}" />
+                            </f:content>
+                        </f:SimpleForm>
+
+                    </IconTabFilter>
+                </items>
+            </IconTabBar>
+
+        </content>
+        <footer>
+            <Bar id="_IDGenBar2">
+                <contentRight>
+                    <Button id="_IDGenButton2" text="Delete Product" icon="sap-icon://delete" press="onDelete" type="Critical"></Button>
+                    <Button id="_IDGenButton4" text="Edit Product" icon="sap-icon://edit" press="onEdit" type="Attention"></Button>
+                </contentRight>
+            </Bar>
+        </footer>
+
+    </Page>
+</mvc:View>
